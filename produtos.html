@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - CleanPro</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-spray-can"></i>
+                <h1>CleanPro</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html" class="active">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="cart-container">
+                <i class="fas fa-shopping-cart cart-icon"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossos Produtos</h1>
+            <p>Encontre os melhores produtos de limpeza para suas necessidades</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <div class="container">
+            <div class="filter-bar">
+                <h3>Filtrar por categoria:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="desinfetantes">Desinfetantes</button>
+                    <button class="filter-btn" data-filter="detergentes">Detergentes</button>
+                    <button class="filter-btn" data-filter="multipropósito">Multiproposito</button>
+                    <button class="filter-btn" data-filter="especiais">Especiais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Desinfetantes -->
+                <div class="product-card" data-category="desinfetantes">
+                    <div class="product-image">
+                        <i class="fas fa-bottle-droplet"></i>
+                    </div>
+                    <h3>Desinfetante Multiuso</h3>
+                    <p>Elimina 99,9% dos germes e bactérias. Ideal para todas as superfícies.</p>
+                    <div class="price">R$ 12,90</div>
+                    <button class="btn-add-cart" data-product="1">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="desinfetantes">
+                    <div class="product-image">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Álcool 70%</h3>
+                    <p>Desinfetante para mãos e superfícies. Embalagem de 1 litro.</p>
+                    <div class="price">R$ 6,90</div>
+                    <button class="btn-add-cart" data-product="3">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="desinfetantes">
+                    <div class="product-image">
+                        <i class="fas fa-virus-slash"></i>
+                    </div>
+                    <h3>Bactericida Hospitalar</h3>
+                    <p>Desinfetante profissional para ambientes hospitalares e clínicos.</p>
+                    <div class="price">R$ 18,50</div>
+                    <button class="btn-add-cart" data-product="5">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Detergentes -->
+                <div class="product-card" data-category="detergentes">
+                    <div class="product-image">
+                        <i class="fas fa-soap"></i>
+                    </div>
+                    <h3>Sabão Líquido Premium</h3>
+                    <p>Fórmula concentrada com fragrância duradoura. 500ml.</p>
+                    <div class="price">R$ 8,50</div>
+                    <button class="btn-add-cart" data-product="2">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="detergentes">
+                    <div class="product-image">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Detergente Neutro</h3>
+                    <p>Suave para as mãos, forte contra a gordura. Biodegradável.</p>
+                    <div class="price">R$ 4,90</div>
+                    <button class="btn-add-cart" data-product="6">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="detergentes">
+                    <div class="product-image">
+                        <i class="fas fa-pump-soap"></i>
+                    </div>
+                    <h3>Sabão em Pó</h3>
+                    <p>Para roupas brancas e coloridas. Pacote de 1kg.</p>
+                    <div class="price">R$ 7,50</div>
+                    <button class="btn-add-cart" data-product="7">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Multiproposito -->
+                <div class="product-card" data-category="multipropósito">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can-sparkles"></i>
+                    </div>
+                    <h3>Limpa Vidros</h3>
+                    <p>Deixa vidros e espelhos sem manchas. Fórmula anti-embaçante.</p>
+                    <div class="price">R$ 9,90</div>
+                    <button class="btn-add-cart" data-product="4">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="multipropósito">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Limpador Multiuso</h3>
+                    <p>Para pisos, azulejos, bancadas e muito mais. 1 litro.</p>
+                    <div class="price">R$ 11,90</div>
+                    <button class="btn-add-cart" data-product="8">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="multipropósito">
+                    <div class="product-image">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3>Removedor de Cera</h3>
+                    <p>Remove cera e manchas difíceis de pisos e superfícies.</p>
+                    <div class="price">R$ 14,90</div>
+                    <button class="btn-add-cart" data-product="9">Adicionar ao Carrinho</button>
+                </div>
+
+                <!-- Especiais -->
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-toilet"></i>
+                    </div>
+                    <h3>Limpa Vaso Sanitário</h3>
+                    <p>Fórmula ácida que remove sujeira e calcário. 750ml.</p>
+                    <div class="price">R$ 8,90</div>
+                    <button class="btn-add-cart" data-product="10">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Aromatizador de Ambiente</h3>
+                    <p>Fragrância duradoura para todos os ambientes. 300ml.</p>
+                    <div class="price">R$ 12,50</div>
+                    <button class="btn-add-cart" data-product="11">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <h3>Cera Incolor</h3>
+                    <p>Para pisos de madeira e laminados. Proteção e brilho.</p>
+                    <div class="price">R$ 16,90</div>
+                    <button class="btn-add-cart" data-product="12">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Desengordurante</h3>
+                    <p>Remove gordura de fogões, coifas e fritadeiras. 500ml.</p>
+                    <div class="price">R$ 13,90</div>
+                    <button class="btn-add-cart" data-product="13">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Cloro Ativo</h3>
+                    <p>Para limpeza de piscinas e sanitários. Alta concentração.</p>
+                    <div class="price">R$ 9,50</div>
+                    <button class="btn-add-cart" data-product="14">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="product-card" data-category="especiais">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Tira Manchas</h3>
+                    <p>Remove manchas difíceis de roupas e tecidos. 250ml.</p>
+                    <div class="price">R$ 11,50</div>
+                    <button class="btn-add-cart" data-product="15">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CleanPro</h3>
+                    <p>Produtos de limpeza profissional para sua casa e empresa.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-phone"></i> (11) 9999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@cleanpro.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CleanPro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Carrinho de Compras</h3>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be added here -->
+            </div>
+            <div class="cart-total">
+                <h4>Total: R$ <span id="cartTotal">0,00</span></h4>
+            </div>
+            <div class="cart-actions">
+                <button class="btn-checkout">Finalizar Compra</button>
+                <button class="btn-clear-cart">Limpar Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
